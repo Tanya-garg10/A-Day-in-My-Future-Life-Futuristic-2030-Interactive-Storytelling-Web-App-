@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Day in My Future Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Floating Nav -->
+  <nav id="nav" aria-label="Timeline navigation">
+    <button class="nav-dot active" data-target="hero" aria-label="Go to intro"><span class="nav-label">Intro</span></button>
+    <button class="nav-dot" data-target="morning" aria-label="Go to morning"><span class="nav-label">Morning</span></button>
+    <button class="nav-dot" data-target="commute" aria-label="Go to commute"><span class="nav-label">Commute</span></button>
+    <button class="nav-dot" data-target="work" aria-label="Go to work"><span class="nav-label">Work</span></button>
+    <button class="nav-dot" data-target="evening" aria-label="Go to evening"><span class="nav-label">Evening</span></button>
+    <button class="nav-dot" data-target="night" aria-label="Go to night"><span class="nav-label">Night</span></button>
+  </nav>
+
+  <!-- Scroll-down indicator -->
+  <div id="scroll-hint" aria-hidden="true">
+    <div class="scroll-arrow"></div>
+    <span>Scroll to begin</span>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="section hero-section">
+    <div class="particles" aria-hidden="true"></div>
+    <div class="hero-content reveal">
+      <p class="hero-date">Year 2030 &bull; April 29</p>
+      <h1>A Day in My<br /><span class="gradient-text">Future Life</span></h1>
+      <p class="hero-sub">An interactive journey through 24 hours of tomorrow's world.</p>
+      <a href="#morning" class="cta-btn">Begin the Day &darr;</a>
+    </div>
+    <div class="hero-globe" aria-hidden="true">
+      <div class="ring ring-1"></div>
+      <div class="ring ring-2"></div>
+      <div class="ring ring-3"></div>
+      <div class="globe-core"></div>
+    </div>
+  </section>
+
+  <!-- ===== MORNING ===== -->
+  <section id="morning" class="section story-section morning-section">
+    <div class="section-bg" aria-hidden="true"></div>
+    <div class="time-badge reveal"><span class="time-icon">☀️</span> 06:30 AM</div>
+    <div class="story-grid">
+      <div class="story-visual reveal">
+        <div class="visual-card morning-card">
+          <div class="card-scene">
+            <div class="smart-mirror">
+              <div class="mirror-frame"></div>
+              <div class="mirror-ui">
+                <div class="mirror-line"></div>
+                <div class="mirror-line short"></div>
+                <div class="mirror-circle"></div>
+                <div class="mirror-line"></div>
+                <div class="mirror-line short"></div>
+              </div>
+            </div>
+            <div class="floating-icons">
+              <span class="fi fi-1">🌡️</span>
+              <span class="fi fi-2">📰</span>
+              <span class="fi fi-3">☕</span>
+              <span class="fi fi-4">🎵</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <h2>Morning Awakening</h2>
+        <p>The smart blinds slowly rise as bio-sensors detect my lightest sleep phase. A warm amber glow fills the room while the AI assistant reads out today's schedule, weather, and wellness report.</p>
+        <ul class="feature-list">
+          <li><span class="feat-icon">🪞</span> Smart mirror displays health vitals &amp; outfit suggestions</li>
+          <li><span class="feat-icon">🍳</span> Robotic kitchen prepares a personalized nutrition breakfast</li>
+          <li><span class="feat-icon">🧘</span> 10-minute guided AR meditation on the balcony</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COMMUTE ===== -->
+  <section id="commute" class="section story-section commute-section">
+    <div class="section-bg" aria-hidden="true"></div>
+    <div class="time-badge reveal"><span class="time-icon">🚗</span> 08:15 AM</div>
+    <div class="story-grid reverse">
+      <div class="story-visual reveal">
+        <div class="visual-card commute-card">
+          <div class="card-scene">
+            <div class="car-body">
+              <div class="car-roof"></div>
+              <div class="car-window"></div>
+              <div class="car-base"></div>
+              <div class="wheel wheel-front"></div>
+              <div class="wheel wheel-back"></div>
+            </div>
+            <div class="road">
+              <div class="road-line"></div>
+              <div class="road-line"></div>
+              <div class="road-line"></div>
+            </div>
+            <div class="city-silhouette">
+              <div class="building b1"></div>
+              <div class="building b2"></div>
+              <div class="building b3"></div>
+              <div class="building b4"></div>
+              <div class="building b5"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <h2>The Commute</h2>
+        <p>I step into my autonomous electric pod. It glides silently through the solar-paneled streets while I review holographic emails projected on the windshield.</p>
+        <ul class="feature-list">
+          <li><span class="feat-icon">🛞</span> Self-driving EV with zero emissions</li>
+          <li><span class="feat-icon">📡</span> 6G connectivity for seamless AR workspace</li>
+          <li><span class="feat-icon">🌳</span> Green corridors line every city route</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WORK ===== -->
+  <section id="work" class="section story-section work-section">
+    <div class="section-bg" aria-hidden="true"></div>
+    <div class="time-badge reveal"><span class="time-icon">💼</span> 09:00 AM</div>
+    <div class="story-grid">
+      <div class="story-visual reveal">
+        <div class="visual-card work-card">
+          <div class="card-scene">
+            <div class="holo-desk">
+              <div class="desk-surface"></div>
+              <div class="holo-screen screen-1"></div>
+              <div class="holo-screen screen-2"></div>
+              <div class="holo-screen screen-3"></div>
+              <div class="holo-particles">
+                <span class="hp"></span><span class="hp"></span><span class="hp"></span>
+                <span class="hp"></span><span class="hp"></span><span class="hp"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <h2>Work &amp; Innovation</h2>
+        <p>The office is a hybrid space — half physical, half virtual. Colleagues from Tokyo, Berlin, and São Paulo appear as lifelike holograms around the collaboration table.</p>
+        <ul class="feature-list">
+          <li><span class="feat-icon">🖥️</span> Holographic multi-screen workspace</li>
+          <li><span class="feat-icon">🤖</span> AI co-pilot handles research &amp; scheduling</li>
+          <li><span class="feat-icon">🌐</span> Real-time language translation in meetings</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EVENING ===== -->
+  <section id="evening" class="section story-section evening-section">
+    <div class="section-bg" aria-hidden="true"></div>
+    <div class="time-badge reveal"><span class="time-icon">🌆</span> 06:00 PM</div>
+    <div class="story-grid reverse">
+      <div class="story-visual reveal">
+        <div class="visual-card evening-card">
+          <div class="card-scene">
+            <div class="drone-delivery">
+              <div class="drone-body">
+                <div class="drone-arm left"></div>
+                <div class="drone-arm right"></div>
+                <div class="drone-center"></div>
+                <div class="propeller prop-l"></div>
+                <div class="propeller prop-r"></div>
+              </div>
+              <div class="package"></div>
+            </div>
+            <div class="sunset-bg">
+              <div class="sun-circle"></div>
+              <div class="cloud c1"></div>
+              <div class="cloud c2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <h2>Evening Leisure</h2>
+        <p>Back home, a delivery drone drops off farm-fresh groceries. I cook with an AI recipe assistant while immersive spatial audio fills the apartment with a live concert from across the globe.</p>
+        <ul class="feature-list">
+          <li><span class="feat-icon">🚁</span> Drone delivery in under 15 minutes</li>
+          <li><span class="feat-icon">🎶</span> Spatial audio concert streaming</li>
+          <li><span class="feat-icon">🥗</span> AI-curated meals based on health goals</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NIGHT ===== -->
+  <section id="night" class="section story-section night-section">
+    <div class="section-bg" aria-hidden="true"></div>
+    <div class="time-badge reveal"><span class="time-icon">🌙</span> 10:30 PM</div>
+    <div class="story-grid">
+      <div class="story-visual reveal">
+        <div class="visual-card night-card">
+          <div class="card-scene">
+            <div class="night-sky">
+              <div class="star s1"></div>
+              <div class="star s2"></div>
+              <div class="star s3"></div>
+              <div class="star s4"></div>
+              <div class="star s5"></div>
+              <div class="star s6"></div>
+              <div class="star s7"></div>
+              <div class="moon"></div>
+            </div>
+            <div class="bed-scene">
+              <div class="bed-frame"></div>
+              <div class="bed-pillow"></div>
+              <div class="bed-blanket"></div>
+              <div class="sleep-waves">
+                <div class="wave w1"></div>
+                <div class="wave w2"></div>
+                <div class="wave w3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="story-text reveal">
+        <h2>Night &amp; Rest</h2>
+        <p>The room shifts to a deep indigo ambiance. A neural-calm headband gently eases my mind while the smart mattress adjusts temperature and firmness for optimal sleep cycles.</p>
+        <ul class="feature-list">
+          <li><span class="feat-icon">🛏️</span> Climate-adaptive smart mattress</li>
+          <li><span class="feat-icon">🧠</span> Neural-calm band for deep relaxation</li>
+          <li><span class="feat-icon">📊</span> Sleep analytics sync to health dashboard</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-section">
+    <div class="footer-content reveal">
+      <h2 class="gradient-text">The Future is Closer Than You Think</h2>
+      <p>This is just one possible day in 2030. What will yours look like?</p>
+      <a href="#hero" class="cta-btn">Replay the Day &uarr;</a>
+    </div>
+    <p class="footer-copy">&copy; 2030 A Day in My Future Life &mdash; An Interactive Experience</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
